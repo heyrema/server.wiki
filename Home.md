@@ -1,13 +1,9 @@
 # Home
 Welcome to the Rema Wiki!
 
-<p align='center'>
-	<a href='#'><img src='https://raw.githubusercontent.com/paramsiddharth/rema/main/docs/logo.svg' alt='Rema Logo' width='80%' /></a>
-</p>
+<img src='https://github.com/paramsiddharth/rema/blob/main/docs/logo.svg' alt='Rema Logo' width='50px' />
 
-
-
-Rema is currently in alpha, a project in progress.
+Rema is a project in progress, currently in alpha stage.
 To contribute, 
 
 ## Index
