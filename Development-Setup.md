@@ -47,5 +47,3 @@ npm start
 ```
 
 Great! Rema is up and running on http://localhost:8080.
-
-# Made with ❤ by [Param](https://www.paramsid.com).
