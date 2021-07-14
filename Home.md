@@ -10,5 +10,3 @@ To contribute,
 1. [[Development Setup]]
 2. [[Environment Variables]]
 3. [[Template API]]
-
-# Made with ❤ by [Param](https://www.paramsid.com).
