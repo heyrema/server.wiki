@@ -283,4 +283,29 @@ Content-Type: application/json
 }
 ```
 
+## `/api/template/{name}/export`
+This route supports only `GET` requests and returns and triggers
+the download of the exported JSON document for the existing template
+identified by `{name}`.
+
+### `GET`
+```http
+GET /api/template/empty-curly-borders/export
+```
+```json
+{
+	"name": "empty-curly-borders",
+	"title": "Empty, Curly Borders",
+	"background": "data:image/svg+xml;base64,PD94bW...iIgb2Zm=",
+	"dimensions": {
+		"x": 990,
+		"y": 765
+	},
+	"fields": [
+		{ ... },
+		{ ... }
+	]
+}
+```
+
 # Made with ❤ by [Param](https://www.paramsid.com).
