@@ -14,9 +14,17 @@ This route supports 3 methods: `GET`, `POST`, and `DELETE`.
 ### `GET`
 Retrieves the names of all templates.
 
+<details>
+<summary>Request</summary>
+
 ```http
 GET /api/template
 ```
+
+</details>
+<details>
+<summary>Response</summary>
+
 ```json
 {
 	"msg": "3 template(s) found!",
@@ -28,8 +36,13 @@ GET /api/template
 }
 ```
 
+</details>
+
 ### `POST`
 Creates a new template.
+
+<details>
+<summary>Request</summary>
 
 ```http
 POST http://localhost:8080/api/template
@@ -49,6 +62,11 @@ Content-Type: application/json
 	]
 }
 ```
+
+</details>
+<details>
+<summary>Response</summary>
+
 ```json
 {
 	"data": {
@@ -69,13 +87,23 @@ Content-Type: application/json
 }
 ```
 
+</details>
+
 ### `DELETE`
 Deletes multiple templates.
 Currently, it only supports deleting ALL templates at once.
 
+<details>
+<summary>Request</summary>
+
 ```http
 DELETE /api/template
 ```
+
+</details>
+<details>
+<summary>Response</summary>
+
 ```json
 {
 	"msg": "All templates deleted!",
@@ -87,6 +115,8 @@ DELETE /api/template
 }
 ```
 
+</details>
+
 ## `/api/template/{name}`
 This route is used for operations pertaining to the template identified by `{name}`.
 It supports the `GET`, `PATCH`, and `DELETE` methods.
@@ -94,9 +124,17 @@ It supports the `GET`, `PATCH`, and `DELETE` methods.
 ### `GET`
 Retrieves a particular template.
 
+<details>
+<summary>Request</summary>
+
 ```http
 GET /api/template/empty-curly-borders
 ```
+
+</details>
+<details>
+<summary>Response</summary>
+
 ```json
 {
 	"msg": "Template found!",
@@ -117,8 +155,13 @@ GET /api/template/empty-curly-borders
 }
 ```
 
+</details>
+
 ### `PATCH`
 Update a particular template.
+
+<details>
+<summary>Request</summary>
 
 ```http
 PATCH /api/template/empty-curly-borders
@@ -145,6 +188,11 @@ Content-Type: application/json
 	]
 }
 ```
+
+</details>
+<details>
+<summary>Response</summary>
+
 ```json
 {
 	"data": {
@@ -175,12 +223,22 @@ Content-Type: application/json
 }
 ```
 
+</details>
+
 ### `DELETE`
 Deletes a particular template.
+
+<details>
+<summary>Request</summary>
 
 ```http
 DELETE /api/template/empty-curly-borders
 ```
+
+</details>
+<details>
+<summary>Response</summary>
+
 ```json
 {
 	"msg": "Template deleted!",
@@ -197,6 +255,8 @@ DELETE /api/template/empty-curly-borders
 	}
 }
 ```
+
+</details>
 
 ## `/api/template/{name}/preview`
 This route supports only `GET` requests and returns a
@@ -221,6 +281,9 @@ identified by `{name}`.
 
 ### `POST`
 Creates a new template based on an existing template.
+
+<details>
+<summary>Request</summary>
 
 ```http
 POST /api/template/empty-curly-borders/extend
@@ -252,6 +315,11 @@ Content-Type: application/json
 	]
 }
 ```
+
+</details>
+<details>
+<summary>Response</summary>
+
 ```json
 {
 	"data": {
@@ -283,15 +351,27 @@ Content-Type: application/json
 }
 ```
 
+</details>
+
 ## `/api/template/{name}/export`
 This route supports only `GET` requests and returns and triggers
 the download of the exported JSON document for the existing template
 identified by `{name}`.
 
 ### `GET`
+Returns the template as an exported JSON.
+
+<details>
+<summary>Request</summary>
+
 ```http
 GET /api/template/empty-curly-borders/export
 ```
+
+</details>
+<details>
+<summary>Response</summary>
+
 ```json
 {
 	"name": "empty-curly-borders",
@@ -307,5 +387,7 @@ GET /api/template/empty-curly-borders/export
 	]
 }
 ```
+
+</details>
 
 # Made with ❤ by [Param](https://www.paramsid.com).
