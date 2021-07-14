@@ -389,5 +389,3 @@ GET /api/template/empty-curly-borders/export
 ```
 
 </details>
-
-# Made with ❤ by [Param](https://www.paramsid.com).
