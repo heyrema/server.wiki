@@ -9,4 +9,5 @@ To contribute,
 ## Index
 1. [[Development Setup]]
 2. [[Environment Variables]]
-3. [[Template API]]
+3. [[Templates]]
+4. [[Template API]]
