@@ -1,13 +1,16 @@
 # Home
 Welcome to the Rema Wiki!
 
+Rema is a powerful and scalable certificate generation and management system for individuals, businesses, and organizations.
+
 <img src='https://github.com/paramsiddharth/rema/blob/main/docs/logo.svg' alt='Rema Logo' width='50px' />
 
 Rema is a project in progress, currently in alpha stage.
-To contribute, 
+If you plan to contribute, read the belowmentioned
+documentation and get started with your first issue.
 
 ## Index
-1. [[Development Setup]]
-2. [[Environment Variables]]
-3. [[Templates]]
-4. [[Template API]]
+1. [[Development Setup]] : All about setting up the development environment for Rema.
+2. [[Environment Variables]] : The environment variables that affect the execution of Rema.
+3. [[Templates]] : The concept of templates and how they can be used to generate certificates.
+4. [[Template API]] : The API that can be harnessed to automate template-handling in Rema.
