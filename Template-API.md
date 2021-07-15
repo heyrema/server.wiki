@@ -160,6 +160,64 @@ GET /api/template/empty-curly-borders
 ### `PATCH`
 Update a particular template.
 
+The request body is supposed to have an updated version
+of the same template. The untouched global properties
+of the template and the unchanged fields may be omitted.
+
+-	Fields that are supposed to be deleted should have the
+	property `delete` set to `true`.
+
+	<details>
+	<summary>Example</summary>
+
+	```json
+	{
+		"fields": [
+			{ ... },
+			{
+				"name": "unwantedField",
+				"delete": true
+			},
+			{ ... }
+		]
+	}
+	```
+
+	</details>
+
+-	Fields that have the property `fixed` set to true in the
+	template cannot be updated unless `"force": true` is
+	present in the field's body.
+
+	<details>
+	<summary>Example</summary>
+
+	```json
+	{
+		"fields": [
+			{ ... },
+			{
+				"name": "thisFieldFailsToGetUpdated",
+				"position": {
+					"x": 20,
+					"y": 30
+				}
+			},
+			{
+				"name": "thisFieldGetsUpdatedSuccessfully",
+				"position": {
+					"x": 20,
+					"y": 30
+				},
+				"force": true
+			},
+			{ ... }
+		]
+	}
+	```
+
+	</details>
+
 <details>
 <summary>Request</summary>
 
@@ -282,6 +340,10 @@ identified by `{name}`.
 ### `POST`
 Creates a new template based on an existing template.
 
+The same set of updation rules apply here as those of
+`PATCH` on the `/api/template/{name}` route. See
+[here](#patch) for details.
+
 <details>
 <summary>Request</summary>
 
@@ -357,6 +419,11 @@ Content-Type: application/json
 This route supports only `GET` requests and returns and triggers
 the download of the exported JSON document for the existing template
 identified by `{name}`.
+
+The exported JSON can later be sent via a `POST` to
+`/api/template` to recreate the template. All images and
+resources used within the template will be embedded within the
+exported JSON file.
 
 ### `GET`
 Returns the template as an exported JSON.
