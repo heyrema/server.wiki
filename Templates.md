@@ -285,7 +285,7 @@ Properties:
 | :---: | --- |
 | Type | Boolean |
 | Required | No |
-| Description | Indicates the field is not meant to be overriden while extending the template. |
+| Description | Indicates the field is not meant to be overridden while extending the template or during certificate generation. |
 | Default | `false` |
 
 ---
