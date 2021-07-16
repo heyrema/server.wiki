@@ -16,3 +16,9 @@ The following environment variables are used by Rema:
 - `MAX_DIMENSION_OVERRIDE` : Overrides the maximum dimension (in pixels) used by Rema.  
   It can only go as high as 32767 pixels. If exceeded, it falls back to the default value.  
   Default: `9830`.
+- `INTERNAL_STATIC_DIR` : The folder where all internal static resources are stored by
+  Rema, such as images.  
+  Default: The `static` directory in Rema's root.
+- `BASE_ROUTE` : The route on which Rema is been mounted, via reverse-proxying and the like.  
+  This configuration is required for the links in the front-end to work properly.  
+  Default: `/`
