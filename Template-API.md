@@ -90,8 +90,14 @@ Content-Type: application/json
 </details>
 
 ### `DELETE`
-Deletes multiple templates.
-Currently, it only supports deleting ALL templates at once.
+Deletes all/multiple templates.
+-	If no query parameters are provided,
+	- If there are no existing certificates, it deletes all templates.
+	- If there are existing certificates, it returns a failure message.
+-	If the parameter `unused` is provided with any value, it deletes all
+	unused templates i. e. Those not used by any certificate.
+-	If the parameter `force` is provided with any value, it deletes
+	all certificates and templates.
 
 <details>
 <summary>Request</summary>
@@ -286,6 +292,12 @@ Content-Type: application/json
 ### `DELETE`
 Deletes a particular template.
 
+If the templates is being used by at least one certificate,
+it won't be deleted and a failure message will be returned.
+
+To force deletion of the template and its corresponding
+certificates, use the `force` query parameter with any value.
+
 <details>
 <summary>Request</summary>
 
@@ -419,6 +431,11 @@ Content-Type: application/json
 This route supports only `GET` requests and returns and triggers
 the download of the exported JSON document for the existing template
 identified by `{name}`.
+
+All images and resources used in the template are returned as a part
+of the JSON in the form of Base64 encoded data URIs. If you don't want
+this to happen and just want it with resource paths, use the query
+parameter `plain` with any value.
 
 The exported JSON can later be sent via a `POST` to
 `/api/template` to recreate the template. All images and
