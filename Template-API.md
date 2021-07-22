@@ -3,6 +3,7 @@ The template API is used to create, manage, update, extend, and remove templates
 As of now, it isn't authenticated. It functions as a REST API, supporting a variety of routes and methods.
 
 All APIs are mounted on the `/api` route, including the template API.
+Unless states otherwise, all non-empty request bodies are expected to be be JSON.
 
 The following routes and methods are supported in the template API.
 
