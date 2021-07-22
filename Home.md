@@ -14,3 +14,5 @@ documentation and get started with your first issue.
 2. [[Environment Variables]] : The environment variables that affect the execution of Rema.
 3. [[Templates]] : The concept of templates and how they can be used to generate certificates.
 4. [[Template API]] : The API that can be harnessed to automate template-handling in Rema.
+3. [[Certificates]] : The internal storage schema of certificates.
+3. [[Certificate API]] : The API used to generate, render, and manage certificates.
