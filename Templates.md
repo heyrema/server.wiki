@@ -125,6 +125,7 @@ Properties:
   - `x`
   - `y`
 - `fixed`
+- `date`
 
 ### `name`
 | | |
@@ -287,6 +288,14 @@ Properties:
 | Required | No |
 | Description | Indicates the field is not meant to be overridden while extending the template or during certificate generation. |
 | Default | `false` |
+
+### `date`
+| | |
+| :---: | --- |
+| Type | Date |
+| Required | Cannot be set, always generated |
+| Description | The last date the template was modified. |
+| Default | The last date the template was modified, as an ISO string. |
 
 ---
 
