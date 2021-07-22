@@ -6,4 +6,7 @@
 ## Templates
 - [[Templates]]
 - [[Template API]]
+## Certificates
+- [[Certificates]]
+- [[Certificate API]]
 <br>
