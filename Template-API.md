@@ -1,6 +1,4 @@
 # Template API
-A template is a basic boilerplate that can be used to create certificates.
-
 The template API is used to create, manage, update, extend, and remove templates.
 As of now, it isn't authenticated. It functions as a REST API, supporting a variety of routes and methods.
 
