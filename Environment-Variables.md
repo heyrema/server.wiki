@@ -22,3 +22,5 @@ The following environment variables are used by Rema:
 - `BASE_ROUTE` : The route on which Rema is been mounted, via reverse-proxying and the like.  
   This configuration is required for the links in the front-end to work properly.  
   Default: `/`
+- `DIRECTORY` : Any non-empty value implies the certificate directory is to be made available
+  in the front-end.
