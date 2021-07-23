@@ -5,7 +5,7 @@ Rema is a powerful and scalable certificate generation and management system for
 
 <img src='https://github.com/paramsiddharth/rema/blob/main/docs/logo.svg' alt='Rema Logo' width='50px' />
 
-Rema is a project in progress, currently in alpha stage.
+Rema is a project in progress, currently in beta.
 If you plan to contribute, read the belowmentioned
 documentation and get started with your first issue.
 
