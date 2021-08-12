@@ -92,6 +92,7 @@ positioned at various locations in the generated certificates.
 - They may or may not have a predefined value.
 - They may or may not have a default value.
 - Instead of a fixed value, they might have a standard placeholder determining their value upon certificate generation.
+  See [[Placeholders]].
 
 Properties:
 - `name`
@@ -155,7 +156,7 @@ Properties:
 | :---: | --- |
 | Type | Boolean |
 | Required | No |
-| Description | If `true`, the `value` or `defaultValue` is used to dynamically generate the value based on the standard placeholder identifier. |
+| Description | If `true`, the `value` or `defaultValue` is used to dynamically generate the value based on the standard placeholder identifier. See [[Placeholders]]. |
 | Default | `false` |
 
 ### `required`
