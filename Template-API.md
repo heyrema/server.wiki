@@ -223,6 +223,14 @@ of the template and the unchanged fields may be omitted.
 
 	</details>
 
+-	If no query parameters are provided,
+	- If there are no existing certificates associated with the template, it updates the template.
+	- If there are existing certificates associated with the template, it returns a failure message.
+-	If the parameter `force` is provided with any value, it deletes all
+	the associated certificates are deleted and the template is updated.
+-	If both the `force` and `keep` parameters are provided with any values,
+	the associated certificates are retained and the template is updated.
+
 <details>
 <summary>Request</summary>
 
