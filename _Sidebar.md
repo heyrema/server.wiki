@@ -9,4 +9,7 @@
 ## Certificates
 - [[Certificates]]
 - [[Certificate API]]
+## More
+- [[Fonts]]
+- [[Placeholders]]
 <br>

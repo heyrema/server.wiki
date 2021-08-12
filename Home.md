@@ -16,4 +16,5 @@ documentation and get started with your first issue.
 4. [[Template API]] : The API that can be harnessed to automate template-handling in Rema.
 5. [[Certificates]] : The internal storage schema of certificates.
 6. [[Certificate API]] : The API used to generate, render, and manage certificates.
-7. [[Fonts]] : Using fonts for textual fields
+7. [[Fonts]] : Using fonts for textual fields.
+8. [[Placeholders]] : Rendering certificate date/UID inside the certificate as fields, et cetera.
