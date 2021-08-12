@@ -17,21 +17,21 @@ Ordinary:
 <details>
 <summary>View</summary>
 
-- Dosis
+- [Dosis](https://fonts.google.com/specimen/Dosis)
    - Dosis Bold
    - Dosis Medium
    - Dosis Regular
    - Dosis
    - Dosis Semi Bold
    - Dosis Light
-- Mukta
+- [Mukta](https://fonts.google.com/specimen/Mukta)
    - Mukta Medium
    - Mukta Bold
    - Mukta Light
    - Mukta Semi Bold
    - Mukta Regular
    - Mukta
-- Roboto
+- [Roboto](https://fonts.google.com/specimen/Roboto)
    - Roboto Thin Italic
    - Roboto Light Italic
    - Roboto Black
@@ -45,7 +45,7 @@ Ordinary:
    - Roboto Regular
    - Roboto
    - Roboto Medium Italic
-- Montserrat
+- [Montserrat](https://fonts.google.com/specimen/Montserrat)
    - Montserrat Semi Bold
    - Montserrat Light Italic
    - Montserrat Black
@@ -61,7 +61,7 @@ Ordinary:
    - Montserrat Regular
    - Montserrat
    - Montserrat Thin
-- Poppins
+- [Poppins](https://fonts.google.com/specimen/Poppins)
    - Poppins Light
    - Poppins Italic
    - Poppins Regular
@@ -77,7 +77,7 @@ Ordinary:
    - Poppins Light Italic
    - Poppins Medium Italic
    - Poppins Semi Bold Italic
-- Ubuntu
+- [Ubuntu](https://fonts.google.com/specimen/Ubuntu)
    - Ubuntu Medium Italic
    - Ubuntu Light
    - Ubuntu Light Italic
@@ -87,13 +87,13 @@ Ordinary:
    - Ubuntu Bold
    - Ubuntu Bold Italic
    - Ubuntu Italic
-- Noto Sans
+- [Noto Sans](https://fonts.google.com/specimen/Noto+Sans)
    - Noto Sans Bold
    - Noto Sans Bold Italic
    - Noto Sans Regular
    - Noto Sans
    - Noto Sans Italic
-- Open Sans
+- [Open Sans](https://fonts.google.com/specimen/Open+Sans)
    - Open Sans Light Italic
    - Open Sans Bold Italic
    - Open Sans Bold
@@ -111,7 +111,7 @@ Condensed:
 <details>
 <summary>View</summary>
 
-- Roboto Condensed
+- [Roboto Condensed](https://fonts.google.com/specimen/Roboto+Condensed)
    - Roboto Condensed Bold Italic
    - Roboto Condensed Light
    - Roboto Condensed Light Italic
@@ -119,7 +119,7 @@ Condensed:
    - Roboto Condensed Italic
    - Roboto Condensed Regular
    - Roboto Condensed
-- Open Sans Condensed
+- [Open Sans Condensed](https://fonts.google.com/specimen/Open+Sans+Condensed)
    - Open Sans Condensed Light Italic
    - Open Sans Condensed Light
    - Open Sans Condensed
@@ -129,10 +129,13 @@ Condensed:
 
 Monospace:
 
+It is generally safe to assume that `monospace` will be preinstalled as a system
+font.
+
 <details>
 <summary>View</summary>
 
-- Roboto Mono
+- [Roboto Mono](https://fonts.google.com/specimen/Roboto+Mono)
    - Roboto Mono Thin
    - Roboto Mono Light
    - Roboto Mono Semi Bold Italic
@@ -154,25 +157,25 @@ Handwriting:
 <details>
 <summary>View</summary>
 
-- Caveat
+- [Caveat](https://fonts.google.com/specimen/Caveat)
    - Caveat Medium
    - Caveat Semi Bold
    - Caveat Regular
    - Caveat
    - Caveat Bold
-- Pacifico
+- [Pacifico](https://fonts.google.com/specimen/Pacifico)
    - Pacifico Regular
    - Pacifico
-- Patrick Hand
+- [Patrick Hand](https://fonts.google.com/specimen/Patrick%20Hand)
    - Patrick Hand Regular
    - Patrick Hand
-- Satisfy
+- [Satisfy](https://fonts.google.com/specimen/Satisfy)
    - Satisfy Regular
    - Satisfy
-- Indie Flower
+- [Indie Flower](https://fonts.google.com/specimen/Indie+Flower)
    - Indie Flower Regular
    - Indie Flower
-- Dancing Script
+- [Dancing Script](https://fonts.google.com/specimen/Dancing+Script)
    - Dancing Script Medium
    - Dancing Script Semi Bold
    - Dancing Script Bold
