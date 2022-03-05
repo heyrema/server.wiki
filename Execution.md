@@ -22,7 +22,7 @@ Others | See the `node-canvas` [wiki](https://github.com/Automattic/node-canvas/
 Ensuring the abovementioned dependencies are properly set up and configured, install the package dependencies.
 ```bash
 cd src
-npm ci
+npm ci --only=production
 ```
 
 If successful, you can proceed to the next step.
